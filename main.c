@@ -1,6 +1,7 @@
 #include <stdio.h>
 float average(float x, float y, float z );
 void display(float w);
+HIIIIIIII THIS IS TESSTIJGGGGG
 int main()
 {
     float num1, num2, num3;
